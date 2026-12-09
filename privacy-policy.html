@@ -130,7 +130,7 @@
       <section class="card">
         <p class="eyebrow">FitFriz</p>
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: October 6, 2026</p>
+        <p class="meta">Last updated: December 9, 2026</p>
 
         <p>
           This Privacy Policy explains how FitFriz ("FitFriz", "we", "us", or "our") collects, uses,
@@ -215,10 +215,13 @@
           may also process technical signals such as coarse location derived from IP and advertising-related identifiers.
         </p>
 
-        <p>The current iOS app does not include Firebase Analytics or Firebase Crashlytics SDKs and does
-          not send analytics or crash reports to Firebase. Requests to our backend may still generate technical
-          service logs used to operate and secure the service. The iOS app does not access the advertising
-          identifier or track you across other companies’ apps and websites.</p>
+        <p>The iOS app integrates Firebase Analytics (not Firebase Crashlytics) to understand product usage
+          and improve reliability. It may process app instance or device-related identifiers, a pseudonymous
+          internal account identifier, app launches and interactions, planning and shopping progress counts,
+          and technical operation results and errors. Google may derive approximate location from IP addresses.
+          The iOS analytics configuration disables advertising identifier collection and advertising personalization;
+          we do not use these events to track you across other companies’ apps and websites. Requests to our
+          backend may also generate technical service logs used to operate and secure the service.</p>
 
         <h3>E. Information we do not request directly through app permissions</h3>
         <p>
@@ -250,7 +253,7 @@
         <p>We may share or allow processing of information with the following categories of service providers:</p>
         <ul>
           <li>hosting and infrastructure providers that run the FitFriz backend and database;</li>
-          <li>Google Firebase, including Firebase Analytics and Firebase Crashlytics, for the Android app;</li>
+          <li>Google Firebase Analytics for Android and iOS, and Firebase Crashlytics for Android;</li>
           <li>email delivery providers used for account emails, such as Resend when enabled in production; and</li>
           <li>security, logging, and operational providers as needed to run the service.</li>
         </ul>
@@ -357,7 +360,7 @@
         <h2>11. Third-party services</h2>
         <p>FitFriz may rely on third-party services, including:</p>
         <ul>
-          <li>Google Firebase Analytics (Android);</li>
+          <li>Google Firebase Analytics (Android and iOS);</li>
           <li>Google Firebase Crashlytics (Android); and</li>
           <li>Resend or another transactional email provider used for account emails.</li>
         </ul>
